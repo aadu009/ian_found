@@ -18,6 +18,8 @@ const Navbar = () => {
 
     const navLinks = [
         { name: 'Home', href: '/' },
+        { name: 'About Us', href: '/about' },
+        { name: 'Get Involved', href: '/get-involved' },
         { name: 'Mission', href: '/#mission' },
         { name: 'Spirituality', href: '/#spirituality' },
         { name: 'Journey', href: '/#journey' },
